@@ -1,0 +1,2 @@
+model,accuracy,precision_weighted,recall_weighted,f1_weighted,roc_auc_ovr_weighted,train_scenes,test_scenes,train_rows,test_rows
+Backpropagation Neural Network (MLP),0.9840259491132309,0.9844057996342508,0.9840259491132309,0.9841840651122413,0.9987938200427722,7,3,63793,57343

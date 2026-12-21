@@ -1,0 +1,7 @@
+table_name,row_count
+dim_scene,10
+dim_object,911
+dim_time,404
+dim_sample,404
+fact_annotation,18538
+fact_pair_risk,121136

@@ -1,0 +1,78 @@
+support,itemsets
+0.3943171311583675,category_1=human.pedestrian.adult
+0.01792200501915203,category_1=human.pedestrian.construction_worker
+0.016791044776119403,category_1=vehicle.bicycle
+0.011697596090344736,category_1=vehicle.bus.rigid
+0.47672038039889053,category_1=vehicle.car
+0.03802337868181218,category_1=vehicle.motorcycle
+0.03676859067494386,category_1=vehicle.truck
+0.39302106723022057,category_2=human.pedestrian.adult
+0.01905296526218465,category_2=human.pedestrian.construction_worker
+0.01668372738079514,category_2=vehicle.bicycle
+0.01103718134988773,category_2=vehicle.bus.rigid
+0.4797582882049927,category_2=vehicle.car
+0.03937722889974904,category_2=vehicle.motorcycle
+0.03359859992075023,category_2=vehicle.truck
+0.04732697133800026,future_risk=High
+0.8878945978074231,future_risk=Low
+0.06477843085457667,future_risk=Medium
+0.2441635847312112,category_1=human.pedestrian.adult AND category_2=human.pedestrian.adult
+0.009493461894069476,category_1=human.pedestrian.adult AND category_2=human.pedestrian.construction_worker
+0.009972262580900806,category_1=human.pedestrian.adult AND category_2=vehicle.bicycle
+0.09985470875709945,category_1=human.pedestrian.adult AND category_2=vehicle.car
+0.015272090873068286,category_1=human.pedestrian.adult AND category_2=vehicle.motorcycle
+0.008667943468498217,category_1=human.pedestrian.adult AND category_2=vehicle.truck
+0.03324362699775459,category_1=human.pedestrian.adult AND future_risk=High
+0.32624488178576144,category_1=human.pedestrian.adult AND future_risk=Low
+0.0348286223748514,category_1=human.pedestrian.adult AND future_risk=Medium
+0.008915598996169595,category_1=human.pedestrian.construction_worker AND category_2=human.pedestrian.adult
+0.015618808611808215,category_1=human.pedestrian.construction_worker AND future_risk=Low
+0.010071324791969356,category_1=vehicle.bicycle AND category_2=human.pedestrian.adult
+0.015272090873068286,category_1=vehicle.bicycle AND future_risk=Low
+0.005043917580240391,category_1=vehicle.bus.rigid AND category_2=human.pedestrian.adult
+0.011045436534143442,category_1=vehicle.bus.rigid AND future_risk=Low
+0.0983770307753269,category_1=vehicle.car AND category_2=human.pedestrian.adult
+0.32334731211200635,category_1=vehicle.car AND category_2=vehicle.car
+0.016039823008849558,category_1=vehicle.car AND category_2=vehicle.motorcycle
+0.02067098137630432,category_1=vehicle.car AND category_2=vehicle.truck
+0.01036851142517501,category_1=vehicle.car AND future_risk=High
+0.44428576145819576,category_1=vehicle.car AND future_risk=Low
+0.022066107515519746,category_1=vehicle.car AND future_risk=Medium
+0.014512613921542728,category_1=vehicle.motorcycle AND category_2=human.pedestrian.adult
+0.015445449742438251,category_1=vehicle.motorcycle AND category_2=vehicle.car
+0.005563994188350284,category_1=vehicle.motorcycle AND category_2=vehicle.motorcycle
+0.03316933033945318,category_1=vehicle.motorcycle AND future_risk=Low
+0.009584268920882315,category_1=vehicle.truck AND category_2=human.pedestrian.adult
+0.0224953770968168,category_1=vehicle.truck AND category_2=vehicle.car
+0.03499372605996566,category_1=vehicle.truck AND future_risk=Low
+0.032913419627526086,category_2=human.pedestrian.adult AND future_risk=High
+0.3254771496499802,category_2=human.pedestrian.adult AND future_risk=Low
+0.034630497952714306,category_2=human.pedestrian.adult AND future_risk=Medium
+0.016634196275260863,category_2=human.pedestrian.construction_worker AND future_risk=Low
+0.014983159424118346,category_2=vehicle.bicycle AND future_risk=Low
+0.010426297714964998,category_2=vehicle.bus.rigid AND future_risk=Low
+0.010310725135385022,category_2=vehicle.car AND future_risk=High
+0.4472246070532294,category_2=vehicle.car AND future_risk=Low
+0.022222956016378286,category_2=vehicle.car AND future_risk=Medium
+0.034250759476951526,category_2=vehicle.motorcycle AND future_risk=Low
+0.031988838990886274,category_2=vehicle.truck AND future_risk=Low
+0.03146050719852067,category_1=human.pedestrian.adult AND category_2=human.pedestrian.adult AND future_risk=High
+0.1831082419759609,category_1=human.pedestrian.adult AND category_2=human.pedestrian.adult AND future_risk=Low
+0.029594835556729628,category_1=human.pedestrian.adult AND category_2=human.pedestrian.adult AND future_risk=Medium
+0.008238673887201162,category_1=human.pedestrian.adult AND category_2=human.pedestrian.construction_worker AND future_risk=Low
+0.008981640470215295,category_1=human.pedestrian.adult AND category_2=vehicle.bicycle AND future_risk=Low
+0.09761755382380134,category_1=human.pedestrian.adult AND category_2=vehicle.car AND future_risk=Low
+0.013414674415532955,category_1=human.pedestrian.adult AND category_2=vehicle.motorcycle AND future_risk=Low
+0.008478074230616828,category_1=human.pedestrian.adult AND category_2=vehicle.truck AND future_risk=Low
+0.007743362831858407,category_1=human.pedestrian.construction_worker AND category_2=human.pedestrian.adult AND future_risk=Low
+0.009171509708096685,category_1=vehicle.bicycle AND category_2=human.pedestrian.adult AND future_risk=Low
+0.09625544842160877,category_1=vehicle.car AND category_2=human.pedestrian.adult AND future_risk=Low
+0.009774138158763703,category_1=vehicle.car AND category_2=vehicle.car AND future_risk=High
+0.29583278298771626,category_1=vehicle.car AND category_2=vehicle.car AND future_risk=Low
+0.01774039096552635,category_1=vehicle.car AND category_2=vehicle.car AND future_risk=Medium
+0.015461960110949677,category_1=vehicle.car AND category_2=vehicle.motorcycle AND future_risk=Low
+0.019581297054550258,category_1=vehicle.car AND category_2=vehicle.truck AND future_risk=Low
+0.012935873728701624,category_1=vehicle.motorcycle AND category_2=human.pedestrian.adult AND future_risk=Low
+0.014851076476026945,category_1=vehicle.motorcycle AND category_2=vehicle.car AND future_risk=Low
+0.009344868577466648,category_1=vehicle.truck AND category_2=human.pedestrian.adult AND future_risk=Low
+0.02128186501122705,category_1=vehicle.truck AND category_2=vehicle.car AND future_risk=Low

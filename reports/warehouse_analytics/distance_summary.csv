@@ -1,0 +1,4 @@
+risk_name,pair_records,avg_current_distance_m,avg_future_min_distance_m,minimum_future_distance_m
+High,5733,2.05,1.895,0.331
+Medium,7847,5.065,4.638,3.0
+Low,107556,19.068,18.883,6.0

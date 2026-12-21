@@ -1,0 +1,5 @@
+,speed_est,speed_est,speed_est,vx_est,vx_est,vx_est,vy_est,vy_est,vy_est,accel_est,accel_est,accel_est,dt,dt,dt
+,count,mean,median,count,mean,median,count,mean,median,count,mean,median,count,mean,median
+motion_cluster,,,,,,,,,,,,,,,
+0,16351,0.7626,0.048,16351,0.0992,0.0,16351,-0.1721,0.0,15556,-0.0086,0.0,16351,0.4991,0.4999
+1,1276,10.3601,10.0617,1276,-3.8346,-6.2557,1276,7.328,7.1886,1190,0.2539,0.0007,1276,0.4985,0.4999

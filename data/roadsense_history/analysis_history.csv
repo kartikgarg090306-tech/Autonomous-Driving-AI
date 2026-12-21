@@ -1,0 +1,12 @@
+timestamp,filename,input_type,detections_total,unique_object_classes,visual_interaction_indicator,weather,road_surface,lighting
+2026-11-20T22:38:23,Screenshot 2026-11-20 223736.png,Image,4,2,Elevated visual interaction,Clear,Dry,Daylight
+2026-11-20T23:01:39,Screenshot 2026-11-20 223736.png,Image,4,2,Elevated visual interaction,Clear,Dry,Daylight
+2026-11-21T14:37:05,15295826_1080_1920_24fps.mp4,Video,546,4,Elevated visual interaction,Not specified,Not specified,Not specified
+2026-11-21T14:52:09,15295826_1080_1920_24fps.mp4,Video,555,4,Elevated visual interaction,Not specified,Dry,Not specified
+2026-11-21T14:53:16,Screenshot 2026-11-20 223736.png,Image,4,2,Elevated visual interaction,Not specified,Dry,Not specified
+2026-11-22T17:07:01,15295826_1080_1920_24fps.mp4,Video,546,4,Elevated visual interaction,Not specified,Not specified,Not specified
+2026-11-23T09:32:00,Screenshot 2026-11-22 234819.png,Image,20,3,Elevated visual interaction,Not specified,Not specified,Not specified
+2026-11-23T13:20:23,Screenshot 2026-11-22 234807.png,Image,12,3,Elevated visual interaction,Not specified,Not specified,Not specified
+2026-11-23T13:24:44,Screenshot 2026-11-22 234807.png,Image,12,3,Elevated visual interaction,Not specified,Not specified,Not specified
+2026-11-25T13:43:31,Screenshot 2026-11-22 234754.png,Image,12,5,Elevated visual interaction,Not specified,Not specified,Not specified
+2026-11-25T14:50:50,Screenshot 2026-11-22 234754.png,Image,12,5,Elevated visual interaction,Not specified,Not specified,Not specified

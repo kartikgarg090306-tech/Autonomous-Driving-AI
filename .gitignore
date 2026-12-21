@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+*.pyo
+data/raw/
+data/features/*.csv
+data/processed/*.csv
+data/warehouse/*.sqlite
+models/*.joblib
+roadsense_outputs/
+*.pt

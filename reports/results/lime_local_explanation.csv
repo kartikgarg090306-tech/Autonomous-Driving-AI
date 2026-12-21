@@ -1,0 +1,16 @@
+feature_condition,lime_weight
+18.18 < distance_now_m <= 24.22,0.05994100250416341
+category_1_vehicle.motorcycle <= 0.00,0.03614785647169984
+category_2_human.pedestrian.construction_worker <= 0.00,0.03311008449156322
+category_2_vehicle.bus.bendy <= 0.00,-0.031131077473559136
+category_2_vehicle.motorcycle <= 0.00,-0.029820831215350282
+category_2_vehicle.bus.rigid <= 0.00,0.027920022215050088
+category_2_human.pedestrian.child <= 0.00,0.027357516098094777
+0.10 < relative_dy <= 10.01,-0.02200777567454644
+category_1_vehicle.bus.bendy <= 0.00,0.02143298786499138
+relative_dx > 10.40,0.02072743642800238
+category_2_vehicle.truck <= 0.00,-0.01660876098389395
+category_2_vehicle.bicycle <= 0.00,0.016261784934170034
+category_1_human.pedestrian.construction_worker <= 0.00,-0.015089259888609196
+ttc_now_s <= 16.38,-0.013968225169734673
+category_1_human.pedestrian.child <= 0.00,0.01109849664741011
