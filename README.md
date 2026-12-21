@@ -1,4 +1,3 @@
-<<<<<<< HEAD
 # Autonomous-Driving-AI
 End-to-end autonomous driving AI and RoadSense analytics suite featuring nuScenes data warehousing, trajectory and pair-risk ML models, SHAP/LIME explainability, YOLO11 perception, and interactive dashboards.
 =======
